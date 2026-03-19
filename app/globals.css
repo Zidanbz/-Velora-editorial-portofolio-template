@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --ink: #0b0b0b;
+  --muted: #f5f5f4;
+  --stroke: #e5e7eb;
+  --accent: #ffc107;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: radial-gradient(circle at 20% 20%, #fdfaf3 0, transparent 35%),
+    radial-gradient(circle at 80% 10%, #fff6d6 0, transparent 28%),
+    var(--background);
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  letter-spacing: 0.01em;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--accent);
+  color: #0f0f0f;
+}
